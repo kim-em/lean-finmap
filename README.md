@@ -1,5 +1,7 @@
 # Lean FinMap
 
+> **Archived (2026-12-16):** abandoned experiment. No longer maintained.
+
 A Lean 4 library providing efficient finite maps with algebraic operations, built on top of tree-based data structures.
 
 ## Overview
